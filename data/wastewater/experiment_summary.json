@@ -1,0 +1,299 @@
+{
+  "config": {
+    "normalization": "flow-population",
+    "min_weeks": 156,
+    "per_state": 2,
+    "n_sites": 16,
+    "freq": "W",
+    "horizons": [
+      1,
+      2,
+      4
+    ],
+    "histories": [
+      12,
+      26,
+      52,
+      104
+    ],
+    "missing_levels": [
+      0.0,
+      0.1,
+      0.3
+    ],
+    "n_origins": 20,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap": 2000,
+    "tfm_ckpt": "google/timesfm-2.5-200m-pytorch",
+    "tfm_max_context": 1024
+  },
+  "models": [
+    "ar_ols",
+    "ets",
+    "lstm",
+    "naive",
+    "ridge_ar",
+    "sarima",
+    "seasonal_naive",
+    "timesfm_ft",
+    "timesfm_tf_zs",
+    "timesfm_zs",
+    "xgboost"
+  ],
+  "per_model": {
+    "naive": {
+      "mae_mean": 0.4558133014586985,
+      "mae_ci95": [
+        0.4496021932902052,
+        0.46199529454028304
+      ],
+      "rmse_mean": 0.5897707204362571,
+      "n": 2912
+    },
+    "seasonal_naive": {
+      "mae_mean": 0.5067368542030445,
+      "mae_ci95": [
+        0.49810763067795566,
+        0.5153690527121858
+      ],
+      "rmse_mean": 0.6449268380640488,
+      "n": 2912
+    },
+    "ets": {
+      "mae_mean": 0.49809057149051256,
+      "mae_ci95": [
+        0.49059338958440346,
+        0.5058047634758592
+      ],
+      "rmse_mean": 0.6291136239590038,
+      "n": 2912
+    },
+    "ar_ols": {
+      "mae_mean": 0.6040636192168479,
+      "mae_ci95": [
+        0.555621549684939,
+        0.6808684041549523
+      ],
+      "rmse_mean": 1.019596412987458,
+      "n": 2912
+    },
+    "ridge_ar": {
+      "mae_mean": 0.45787596906916544,
+      "mae_ci95": [
+        0.4512675274365317,
+        0.46436148038385416
+      ],
+      "rmse_mean": 0.5776346632484617,
+      "n": 2912
+    },
+    "lstm": {
+      "mae_mean": 0.5332465740369938,
+      "mae_ci95": [
+        0.5261910190225174,
+        0.5406446889179324
+      ],
+      "rmse_mean": 0.6517032720481991,
+      "n": 2880
+    },
+    "timesfm_tf_zs": {
+      "mae_mean": 0.4118286384540857,
+      "mae_ci95": [
+        0.40703952273570776,
+        0.41695318712806845
+      ],
+      "rmse_mean": 0.5234750558173585,
+      "n": 2880
+    },
+    "timesfm_ft": {
+      "mae_mean": 0.4518923329143996,
+      "mae_ci95": [
+        0.44638798816585995,
+        0.4576364123643753
+      ],
+      "rmse_mean": 0.5674709927721348,
+      "n": 2880
+    },
+    "timesfm_zs": {
+      "mae_mean": 0.41183039955866363,
+      "mae_ci95": [
+        0.4067244890375211,
+        0.41694750261601965
+      ],
+      "rmse_mean": 0.5234937020968025,
+      "n": 2880
+    },
+    "xgboost": {
+      "mae_mean": 0.47689904046995274,
+      "mae_ci95": [
+        0.4698236040271916,
+        0.484100876913667
+      ],
+      "rmse_mean": 0.6029292732984134,
+      "n": 2880
+    },
+    "sarima": {
+      "mae_mean": 0.4499680735029251,
+      "mae_ci95": [
+        0.4438585696138876,
+        0.4564072820615173
+      ],
+      "rmse_mean": 0.5694752451462783,
+      "n": 2880
+    }
+  },
+  "best_model": "timesfm_tf_zs",
+  "comparisons": {
+    "timesfm_tf_zs_vs_naive": {
+      "n_pairs": 2880,
+      "cohens_d": 0.2825509557024406,
+      "dm_stat_p": [
+        46.43765787279037,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_seasonal_naive": {
+      "n_pairs": 2880,
+      "cohens_d": 0.4773361616272228,
+      "dm_stat_p": [
+        22.12227584224381,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_ets": {
+      "n_pairs": 2880,
+      "cohens_d": 0.4922707351151195,
+      "dm_stat_p": [
+        27.824794036790134,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_ar_ols": {
+      "n_pairs": 2880,
+      "cohens_d": 0.15037390390078306,
+      "dm_stat_p": [
+        1.2488624251360487,
+        0.2117153968533818
+      ]
+    },
+    "timesfm_tf_zs_vs_ridge_ar": {
+      "n_pairs": 2880,
+      "cohens_d": 0.28507154183404687,
+      "dm_stat_p": [
+        28.984419506728386,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_lstm": {
+      "n_pairs": 2880,
+      "cohens_d": 0.702621974075911,
+      "dm_stat_p": [
+        38.47854115258241,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_timesfm_ft": {
+      "n_pairs": 2880,
+      "cohens_d": 0.2676211951996191,
+      "dm_stat_p": [
+        26.41140420419779,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_timesfm_zs": {
+      "n_pairs": 2880,
+      "cohens_d": 1.2555629387575077e-05,
+      "dm_stat_p": [
+        1.375614294730636,
+        0.1689410786870824
+      ]
+    },
+    "timesfm_tf_zs_vs_xgboost": {
+      "n_pairs": 2880,
+      "cohens_d": 0.38091996720579246,
+      "dm_stat_p": [
+        30.111817329234928,
+        0.0
+      ]
+    },
+    "timesfm_tf_zs_vs_sarima": {
+      "n_pairs": 2880,
+      "cohens_d": 0.24404251067343746,
+      "dm_stat_p": [
+        26.0371124299584,
+        0.0
+      ]
+    }
+  },
+  "sanity": {
+    "monotonicity_model": "ridge_ar",
+    "monotonicity_history": false,
+    "history_mae": {
+      "12": 0.4529107484320816,
+      "26": 0.49352311380081154,
+      "52": 0.4560243444034667,
+      "104": 0.42919715509147505
+    },
+    "baseline_plausibility": true,
+    "model_mae": {
+      "ar_ols": 0.6040636192168478,
+      "ets": 0.49809057149051267,
+      "lstm": 0.5332465740369938,
+      "naive": 0.4558133014586985,
+      "ridge_ar": 0.45787596906916544,
+      "sarima": 0.4499680735029251,
+      "seasonal_naive": 0.5067368542030446,
+      "timesfm_ft": 0.4518923329143996,
+      "timesfm_tf_zs": 0.41182863845408574,
+      "timesfm_zs": 0.41183039955866363,
+      "xgboost": 0.4768990404699528
+    },
+    "cross_condition_ranks": {
+      "1": [
+        "timesfm_zs",
+        "timesfm_tf_zs",
+        "timesfm_ft",
+        "ridge_ar",
+        "sarima",
+        "naive",
+        "ets",
+        "xgboost",
+        "ar_ols",
+        "seasonal_naive",
+        "lstm"
+      ],
+      "2": [
+        "timesfm_tf_zs",
+        "timesfm_zs",
+        "naive",
+        "timesfm_ft",
+        "sarima",
+        "ridge_ar",
+        "xgboost",
+        "ets",
+        "seasonal_naive",
+        "ar_ols",
+        "lstm"
+      ],
+      "4": [
+        "timesfm_tf_zs",
+        "timesfm_zs",
+        "sarima",
+        "naive",
+        "timesfm_ft",
+        "ridge_ar",
+        "xgboost",
+        "seasonal_naive",
+        "lstm",
+        "ets",
+        "ar_ols"
+      ]
+    },
+    "best_model_stable": false
+  }
+}

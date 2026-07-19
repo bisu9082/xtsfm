@@ -1,0 +1,120 @@
+{
+  "config": {
+    "freq": "W",
+    "lags": 4,
+    "drug_lags": 2,
+    "horizons": [
+      1,
+      2
+    ],
+    "n_origins": 20,
+    "min_points": 60,
+    "ridge": 1.0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap": 2000
+  },
+  "n_pairs": 160,
+  "mae_uni": 1.0469367152354772,
+  "mae_cov": 1.5874358978161678,
+  "improvement_pct": -51.62672917236659,
+  "uni_ci": [
+    0.8128441382393514,
+    1.2931175192500206
+  ],
+  "cov_ci": [
+    1.2862932471693322,
+    1.9070125204257358
+  ],
+  "dm_cov_vs_uni": [
+    -5.693638847222912,
+    1.2435999341420256e-08
+  ],
+  "cohens_d": -0.3016723871006125,
+  "per_virus": {
+    "SARS-CoV-2": {
+      "uni": 0.1334,
+      "cov": 0.1412,
+      "n": 40
+    },
+    "Influenza A virus": {
+      "uni": 2.732,
+      "cov": 4.162,
+      "n": 40
+    },
+    "Influenza B virus": {
+      "uni": 0.3185,
+      "cov": 0.5186,
+      "n": 40
+    },
+    "RSV": {
+      "uni": 1.0039,
+      "cov": 1.528,
+      "n": 40
+    }
+  },
+  "leadlag_median_weeks": 2.0,
+  "leadlag_examples": [
+    {
+      "location": "Zurich",
+      "virus": "Influenza B virus",
+      "drug": "Dextrorphan",
+      "lead_weeks": 8,
+      "corr": 0.834
+    },
+    {
+      "location": "Zurich",
+      "virus": "Influenza B virus",
+      "drug": "Pheniramine",
+      "lead_weeks": 8,
+      "corr": 0.751
+    },
+    {
+      "location": "Chur",
+      "virus": "Influenza A virus",
+      "drug": "Dextrorphan",
+      "lead_weeks": 1,
+      "corr": 0.744
+    },
+    {
+      "location": "Zurich",
+      "virus": "Influenza B virus",
+      "drug": "Codeine",
+      "lead_weeks": 8,
+      "corr": 0.723
+    },
+    {
+      "location": "Chur",
+      "virus": "Influenza A virus",
+      "drug": "N-desmethylpheniramine",
+      "lead_weeks": 6,
+      "corr": 0.719
+    },
+    {
+      "location": "Zurich",
+      "virus": "Influenza B virus",
+      "drug": "N-desmethylpheniramine",
+      "lead_weeks": 6,
+      "corr": 0.702
+    },
+    {
+      "location": "Chur",
+      "virus": "Influenza A virus",
+      "drug": "Pheniramine",
+      "lead_weeks": 5,
+      "corr": 0.699
+    },
+    {
+      "location": "Zurich",
+      "virus": "Influenza B virus",
+      "drug": "Acetaminophen",
+      "lead_weeks": 5,
+      "corr": 0.683
+    }
+  ]
+}

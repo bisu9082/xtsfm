@@ -1,0 +1,40 @@
+{
+  "cities": [
+    "Basel",
+    "Bern",
+    "Chur",
+    "Geneva",
+    "Lausanne",
+    "Lugano",
+    "Neuchatel",
+    "Schwyz",
+    "Solothurn",
+    "Zurich"
+  ],
+  "mean_mae": {
+    "ar_ols": 0.2729,
+    "chronos": 0.2231,
+    "ets": 0.2643,
+    "naive": 0.2025,
+    "ridge_ar": 0.2259,
+    "seasonal_naive": 0.2426,
+    "timesfm": 0.2137
+  },
+  "stats": {
+    "timesfm_vs_naive": {
+      "dMAE": 0.0112,
+      "t": 3.04,
+      "n": 10
+    },
+    "timesfm_vs_ridge_ar": {
+      "dMAE": -0.0122,
+      "t": -3.136,
+      "n": 10
+    },
+    "timesfm_vs_ets": {
+      "dMAE": -0.0506,
+      "t": -6.836,
+      "n": 10
+    }
+  }
+}
