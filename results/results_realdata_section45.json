@@ -1,0 +1,109 @@
+{
+ "source": "archived per-window records; no model was run",
+ "domains": {
+  "wastewater": {
+   "file": "results_realdata_wbe.json",
+   "n_windows": 60,
+   "n_clusters": 4,
+   "clusters": [
+    "Chur",
+    "Geneva",
+    "Lugano",
+    "Zurich"
+   ],
+   "cluster_unit": "location",
+   "faith_native": 0.9117356796128054,
+   "faith_mean": 0.7103230956631402,
+   "faith_random": 0.4796180404101809,
+   "native_minus_mean": 0.20141258394966524,
+   "cluster_bootstrap_ci95": [
+    0.13031226862221956,
+    0.24813060189286867
+   ],
+   "window_bootstrap_ci95": [
+    0.13271344064579654,
+    0.27762290062072376
+   ],
+   "cohens_d_paired": 0.6887678264775804,
+   "cohens_d_stored": 0.6887678264775804,
+   "covariate_share": 0.08987175598066587,
+   "covariate_share_chance": 0.8,
+   "n_variates": 5,
+   "n_cells": 30,
+   "stored_vs_recomputed": {
+    "faith_native": {
+     "stored": 0.9117356796128054,
+     "recomputed": 0.9117356796128054,
+     "abs_diff": 0.0
+    },
+    "faith_mean": {
+     "stored": 0.7103230956631402,
+     "recomputed": 0.7103230956631402,
+     "abs_diff": 0.0
+    },
+    "faith_random": {
+     "stored": 0.4796180404101809,
+     "recomputed": 0.4796180404101809,
+     "abs_diff": 0.0
+    }
+   }
+  },
+  "influenza": {
+   "file": "results_realdata_flu.json",
+   "n_windows": 80,
+   "n_clusters": 10,
+   "clusters": [
+    "DE",
+    "DK",
+    "GE",
+    "MD",
+    "NL",
+    "NO",
+    "RU",
+    "SI",
+    "SK",
+    "XI"
+   ],
+   "cluster_unit": "country",
+   "faith_native": 0.4071912821382284,
+   "faith_mean": 0.3793539451871766,
+   "faith_random": 0.24513438147841954,
+   "native_minus_mean": 0.02783733695105184,
+   "cluster_bootstrap_ci95": [
+    -0.006108160471994779,
+    0.06260423163701488
+   ],
+   "window_bootstrap_ci95": [
+    0.004657191776786931,
+    0.05281393313562147
+   ],
+   "cohens_d_paired": 0.24840925731810243,
+   "cohens_d_stored": 0.24840925731810243,
+   "covariate_share": 0.2655734245933456,
+   "covariate_share_chance": 0.75,
+   "n_variates": 4,
+   "n_cells": 24,
+   "stored_vs_recomputed": {
+    "faith_native": {
+     "stored": 0.4071912821382284,
+     "recomputed": 0.4071912821382284,
+     "abs_diff": 0.0
+    },
+    "faith_mean": {
+     "stored": 0.3793539451871766,
+     "recomputed": 0.3793539451871766,
+     "abs_diff": 0.0
+    },
+    "faith_random": {
+     "stored": 0.24513438147841954,
+     "recomputed": 0.24513438147841954,
+     "abs_diff": 0.0
+    }
+   }
+  }
+ },
+ "covariate_share_range_pct": [
+  8.987175598066587,
+  26.55734245933456
+ ]
+}

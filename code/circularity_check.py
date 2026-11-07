@@ -33,6 +33,11 @@ def remove_batch(y,X,removed_list,op):
                 rng=np.random.default_rng(1000+m*97+v); col[rt]=col[rt]+rng.normal(0,col.std()+1e-6,len(rt))
             elif op=='carry':
                 for t in rt: col[t]=col[t-1] if t>0 else col.mean()
+            else:
+                # Returning the input unchanged for an unknown name silently yields a
+                # faithfulness of exactly zero, which reads as a perfectly unfaithful
+                # attribution rather than as the typo it is.
+                raise ValueError(f"unknown removal operator {op!r}")
     return PT,PF,OT,OF
 
 def faith_op(mf,y,X,phi,op):
@@ -71,17 +76,17 @@ def cd(a,b): d=np.array(a)-np.array(b); return float(d.mean()/(d.std(ddof=1)+1e-
 def run(a):
     mf=C.make_forecaster(device=a.device); n=C.NVAR*C.NBLOCK
     methods={
-     'native_shap':lambda y,X:P.shapley_perm(mf,y,X,'native',n,np.random.default_rng(7),m_perm=a.m_perm),
-     'mean_shap':  lambda y,X:P.shapley_perm(mf,y,X,'mean',n,np.random.default_rng(7),m_perm=a.m_perm),
-     'zero_shap':  lambda y,X:zero_shap(mf,y,X,n,np.random.default_rng(7),a.m_perm),
-     'occlusion':  lambda y,X:B.occlusion(mf,y,X),
-     'grad_input': lambda y,X:B.grad_input(mf,y,X),
-     'random':     lambda y,X:np.random.default_rng(1).normal(size=n)}
+     'native_shap':lambda y,X,s:P.shapley_perm(mf,y,X,'native',n,np.random.default_rng(7),m_perm=a.m_perm),
+     'mean_shap':  lambda y,X,s:P.shapley_perm(mf,y,X,'mean',n,np.random.default_rng(7),m_perm=a.m_perm),
+     'zero_shap':  lambda y,X,s:zero_shap(mf,y,X,n,np.random.default_rng(7),a.m_perm),
+     'occlusion':  lambda y,X,s:B.occlusion(mf,y,X),
+     'grad_input': lambda y,X,s:B.grad_input(mf,y,X),
+     'random':     lambda y,X,s:np.random.default_rng(1000+s).normal(size=n)}
     ops=['interp','noise','carry','native']  # neutral first, native last (ref)
     res={op:{m:[] for m in methods} for op in ops}
     for s in range(a.seeds):
         y,X,_=C.generate_series(s)
-        phis={m:fn(y,X) for m,fn in methods.items()}
+        phis={m:fn(y,X,s) for m,fn in methods.items()}
         for op in ops:
             for m in methods: res[op][m].append(faith_op(mf,y,X,phis[m],op))
         print('seed',s,'interp:',{m:round(np.mean(res['interp'][m]),3) for m in ['native_shap','mean_shap','occlusion']},flush=True)

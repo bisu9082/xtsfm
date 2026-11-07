@@ -11,16 +11,19 @@ def run(a):
     mf=C.make_forecaster(device=a.device); n=C.NVAR*C.NBLOCK
     neutral=['interp','noise','carry']; allops=neutral+['native']
     methods={
-     'native_shap':lambda y,X:P.shapley_perm(mf,y,X,'native',n,np.random.default_rng(7),m_perm=a.m_perm),
-     'mean_shap':  lambda y,X:P.shapley_perm(mf,y,X,'mean',n,np.random.default_rng(7),m_perm=a.m_perm),
-     'zero_shap':  lambda y,X:CC.zero_shap(mf,y,X,n,np.random.default_rng(7),a.m_perm),
-     'occlusion':  lambda y,X:__import__('baselines').occlusion(mf,y,X),
-     'grad_input': lambda y,X:__import__('baselines').grad_input(mf,y,X),
-     'IG':         lambda y,X:__import__('baselines').integrated_gradients(mf,y,X,steps=6),
-     'random':     lambda y,X:np.random.default_rng(1).normal(size=n)}
+     'native_shap':lambda y,X,s:P.shapley_perm(mf,y,X,'native',n,np.random.default_rng(7),m_perm=a.m_perm),
+     'mean_shap':  lambda y,X,s:P.shapley_perm(mf,y,X,'mean',n,np.random.default_rng(7),m_perm=a.m_perm),
+     'zero_shap':  lambda y,X,s:CC.zero_shap(mf,y,X,n,np.random.default_rng(7),a.m_perm),
+     'occlusion':  lambda y,X,s:__import__('baselines').occlusion(mf,y,X),
+     'grad_input': lambda y,X,s:__import__('baselines').grad_input(mf,y,X),
+     'IG':         lambda y,X,s:__import__('baselines').integrated_gradients(mf,y,X,steps=6),
+     'random':     lambda y,X,s:np.random.default_rng(100+s).normal(size=n)}
+    # The random baseline is resampled for every seed. The submitted version used a
+    # single fixed draw (default_rng(1)) reused across seeds, which reported one
+    # ordering instead of a null distribution.
     res={op:{m:[] for m in methods} for op in allops}
     for s in range(a.seeds):
-        y,X,_=C.generate_series(s); phis={m:fn(y,X) for m,fn in methods.items()}
+        y,X,_=C.generate_series(s); phis={m:fn(y,X,s) for m,fn in methods.items()}
         for op in allops:
             for m in methods: res[op][m].append(CC.faith_op(mf,y,X,phis[m],op))
         print('seed',s,'done',flush=True)

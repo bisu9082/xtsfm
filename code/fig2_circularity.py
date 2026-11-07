@@ -2,11 +2,31 @@
 import json, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import argparse, os
+_ap=argparse.ArgumentParser()
+_ap.add_argument("--extraops", default="../results/results_extraops48.json",
+                 help="extra_operators.py output (7 methods x 6 operators x seeds)")
+_ap.add_argument("--extra", default="../results/results_extra_48_ns3000.json",
+                 help="extra_baselines.py output (TimeSHAP-style row)")
+_ap.add_argument("--out", default=None, help="output PNG path")
+_a=_ap.parse_args()
+
+def _load(extraops_path, extra_path=None):
+    """Return {operator: {method: [per-seed values]}} from the files the paper names."""
+    eo=json.load(open(extraops_path))
+    per={}
+    for r in eo["per_seed"]:
+        for m,d in r["faith"].items():
+            for op,v in d.items(): per.setdefault(op,{}).setdefault(m,[]).append(float(v))
+    if extra_path and os.path.exists(extra_path):
+        ex=json.load(open(extra_path))
+        for op,v in ex["timeshap_faith"].items(): per.setdefault(op,{})["timeshap"]=[float(x) for x in v]
+    return per, eo["config"]
 from matplotlib.patches import Rectangle
 from matplotlib.lines import Line2D
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8.5,"axes.linewidth":0.8,"savefig.dpi":400})
 SERIF={"fontfamily":"DejaVu Serif","fontweight":"bold"}
-d=json.load(open("results_robustness.json"))
+d,_cfg=_load(_a.extraops)
 ops=["native","interp","noise","carry"]; neutral=["interp","noise","carry"]
 order=["IG","grad_input","native_shap","zero_shap","mean_shap","occlusion","random"]
 nice={"IG":"IG","grad_input":"Grad×Input","native_shap":"native-SHAP","zero_shap":"zero-SHAP",
@@ -49,7 +69,7 @@ for i,m in enumerate(order):
     if m=="native_shap":
         axb.get_yticklabels()[i].set_color(C_NAT); axb.get_yticklabels()[i].set_fontweight("bold")
         axb.axhspan(i-0.45,i+0.45,color="#f3eefb",zorder=0)
-axb.invert_yaxis(); axb.set_xlim(0.36,0.90); axb.set_ylim(6.6,-0.6)
+axb.invert_yaxis(); axb.set_xlim(0.18,0.95); axb.set_ylim(6.6,-0.6)
 axb.set_xlabel("faithfulness",fontsize=7.8,labelpad=2)
 for s in ("top","right","left"): axb.spines[s].set_visible(False)
 axb.tick_params(length=0,labelsize=6.9)
@@ -57,4 +77,4 @@ leg=[Line2D([0],[0],marker="o",color="none",markerfacecolor=C_CIRC,markersize=7.
      Line2D([0],[0],marker="o",color="none",markerfacecolor=C_ROB,markersize=7.5,label="neutral operators (robust)")]
 axb.legend(handles=leg,loc="lower center",bbox_to_anchor=(0.5,1.03),ncol=2,fontsize=7.0,frameon=False,handletextpad=0.4,columnspacing=1.6)
 fig.text(0.60,0.955,"b",**SERIF,fontsize=13,va="top"); fig.text(0.825,0.955,"Native op spares only native-SHAP",fontsize=8.8,ha="center",va="top",fontweight="bold")
-fig.savefig("Fig_circularity.png",dpi=400,bbox_inches="tight",facecolor="white"); print("saved Fig_circularity.png")
+fig.savefig(_a.out or "Fig_circularity.png",dpi=400,bbox_inches="tight",facecolor="white"); print("saved", _a.out or "Fig_circularity.png")

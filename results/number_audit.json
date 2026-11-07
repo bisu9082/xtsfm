@@ -1,0 +1,953 @@
+{
+ "counts": {
+  "traced": 75,
+  "ambiguous": 12,
+  "untraced": 12
+ },
+ "candidate_tiers": {
+  "A": 569,
+  "C": 1679,
+  "B": 1110,
+  "D": 3308
+ },
+ "traced": [
+  {
+   "line": 45,
+   "literal": "97",
+   "tier": "C",
+   "n": 5,
+   "sources": [
+    "results_extra.json:timeshap_faith.interp[mean of 12] x100",
+    "results_extra.json:timeshap_faith.carry[mean of 12] x100",
+    "results_extraops.json:per_seed[*].faith.occlusion.cond_mean[mean of 12] x100"
+   ]
+  },
+  {
+   "line": 129,
+   "literal": "97",
+   "tier": "C",
+   "n": 5,
+   "sources": [
+    "results_extra.json:timeshap_faith.interp[mean of 12] x100",
+    "results_extra.json:timeshap_faith.carry[mean of 12] x100",
+    "results_extraops.json:per_seed[*].faith.occlusion.cond_mean[mean of 12] x100"
+   ]
+  },
+  {
+   "line": 496,
+   "literal": "0.808",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.IG.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 496,
+   "literal": "0.807",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.grad_input.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 497,
+   "literal": "0.790",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.native_shap.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 497,
+   "literal": "0.788",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extra.json:timeshap_robust"
+   ]
+  },
+  {
+   "line": 497,
+   "literal": "0.779",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.zero_shap.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 498,
+   "literal": "0.778",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_extraops.json:summary.mean_shap.neutral_mean_old3",
+    "results_moirai_null.json:summary.native.native_shap.faith"
+   ]
+  },
+  {
+   "line": 498,
+   "literal": "0.717",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.occlusion.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.808",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.IG.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.807",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.grad_input.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.790",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.native_shap.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.788",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extra.json:timeshap_robust"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.779",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.zero_shap.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.778",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_extraops.json:summary.mean_shap.neutral_mean_old3",
+    "results_moirai_null.json:summary.native.native_shap.faith"
+   ]
+  },
+  {
+   "line": 545,
+   "literal": "0.717",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.occlusion.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.428",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.IG.per_operator.noise"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.429",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.grad_input.per_operator.noise"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.445",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_extraops.json:summary.native_shap.per_operator.noise",
+    "results_moment_a16.json:summary.native.per_operator.carry"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.421",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_amortized_percell.json:across_runs.spearman.ci95[mean of 2]",
+    "results_extra.json:timeshap_faith.noise[mean of 12]"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.452",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.zero_shap.per_operator.noise"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.449",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.mean_shap.per_operator.noise"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.375",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.occlusion.per_operator.noise"
+   ]
+  },
+  {
+   "line": 546,
+   "literal": "0.235",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_moirai_null.json:summary.noise.null_mean"
+   ]
+  },
+  {
+   "line": 554,
+   "literal": "0.452",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.zero_shap.per_operator.noise"
+   ]
+  },
+  {
+   "line": 554,
+   "literal": "0.449",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.mean_shap.per_operator.noise"
+   ]
+  },
+  {
+   "line": 555,
+   "literal": "0.445",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_extraops.json:summary.native_shap.per_operator.noise",
+    "results_moment_a16.json:summary.native.per_operator.carry"
+   ]
+  },
+  {
+   "line": 555,
+   "literal": "0.429",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.grad_input.per_operator.noise"
+   ]
+  },
+  {
+   "line": 555,
+   "literal": "0.428",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.IG.per_operator.noise"
+   ]
+  },
+  {
+   "line": 584,
+   "literal": "0.474",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_chronos2_circularity.json:summary.native_shap.native_op"
+   ]
+  },
+  {
+   "line": 585,
+   "literal": "0.517",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:summary.mean_shap.native_op",
+    "results_chronos2_circularity.json:summary.zero_shap.native_op"
+   ]
+  },
+  {
+   "line": 586,
+   "literal": "0.524",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_chronos2_circularity.json:summary.native_shap.neutral_mean"
+   ]
+  },
+  {
+   "line": 587,
+   "literal": "0.556",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:summary.mean_shap.neutral_mean",
+    "results_chronos2_circularity.json:summary.zero_shap.neutral_mean"
+   ]
+  },
+  {
+   "line": 590,
+   "literal": "0.474",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_chronos2_circularity.json:summary.native_shap.native_op"
+   ]
+  },
+  {
+   "line": 591,
+   "literal": "0.524",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_chronos2_circularity.json:summary.native_shap.neutral_mean"
+   ]
+  },
+  {
+   "line": 607,
+   "literal": "0.474",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_chronos2_circularity.json:summary.native_shap.native_op"
+   ]
+  },
+  {
+   "line": 607,
+   "literal": "0.524",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_chronos2_circularity.json:summary.native_shap.neutral_mean"
+   ]
+  },
+  {
+   "line": 607,
+   "literal": "0.525",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_semisynth.json:summary.cov_nec.auroc_mean_shap.mean"
+   ]
+  },
+  {
+   "line": 608,
+   "literal": "0.517",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:summary.mean_shap.native_op",
+    "results_chronos2_circularity.json:summary.zero_shap.native_op"
+   ]
+  },
+  {
+   "line": 608,
+   "literal": "0.575",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:raw.interp.mean_shap[mean of 12]",
+    "results_chronos2_circularity.json:raw.interp.zero_shap[mean of 12]"
+   ]
+  },
+  {
+   "line": 608,
+   "literal": "0.520",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:raw.noise.mean_shap[mean of 12]",
+    "results_chronos2_circularity.json:raw.noise.zero_shap[mean of 12]"
+   ]
+  },
+  {
+   "line": 608,
+   "literal": "0.573",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:raw.carry.mean_shap[mean of 12]",
+    "results_chronos2_circularity.json:raw.carry.zero_shap[mean of 12]"
+   ]
+  },
+  {
+   "line": 608,
+   "literal": "0.556",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:summary.mean_shap.neutral_mean",
+    "results_chronos2_circularity.json:summary.zero_shap.neutral_mean"
+   ]
+  },
+  {
+   "line": 609,
+   "literal": "0.517",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:summary.mean_shap.native_op",
+    "results_chronos2_circularity.json:summary.zero_shap.native_op"
+   ]
+  },
+  {
+   "line": 609,
+   "literal": "0.575",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:raw.interp.mean_shap[mean of 12]",
+    "results_chronos2_circularity.json:raw.interp.zero_shap[mean of 12]"
+   ]
+  },
+  {
+   "line": 609,
+   "literal": "0.520",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:raw.noise.mean_shap[mean of 12]",
+    "results_chronos2_circularity.json:raw.noise.zero_shap[mean of 12]"
+   ]
+  },
+  {
+   "line": 609,
+   "literal": "0.573",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:raw.carry.mean_shap[mean of 12]",
+    "results_chronos2_circularity.json:raw.carry.zero_shap[mean of 12]"
+   ]
+  },
+  {
+   "line": 609,
+   "literal": "0.556",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_chronos2_circularity.json:summary.mean_shap.neutral_mean",
+    "results_chronos2_circularity.json:summary.zero_shap.neutral_mean"
+   ]
+  },
+  {
+   "line": 630,
+   "literal": "0.123",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_moirai_null.json:per_seed[*].by_op.interp.null_min_sampled[mean of 12]"
+   ]
+  },
+  {
+   "line": 646,
+   "literal": "0.340",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_moirai_univariate.json:summary.mean.carry.advantage",
+    "results_moirai_univariate.json:summary.zero.carry.advantage"
+   ]
+  },
+  {
+   "line": 646,
+   "literal": "0.278",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.zero_shap.worst_neutral_new5_ci[min]"
+   ]
+  },
+  {
+   "line": 650,
+   "literal": "0.011",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_moment_contrast.json:summary.mean.carry.advantage_ci95[min]",
+    "results_moment_contrast.json:summary.zero.carry.advantage_ci95[min]"
+   ]
+  },
+  {
+   "line": 650,
+   "literal": "0.060",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_moirai_null.json:per_seed[*].by_op.native.null_min_sampled[mean of 12]"
+   ]
+  },
+  {
+   "line": 672,
+   "literal": "0.780",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.native_shap.per_operator.native"
+   ]
+  },
+  {
+   "line": 672,
+   "literal": "0.340",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_moirai_univariate.json:summary.mean.carry.advantage",
+    "results_moirai_univariate.json:summary.zero.carry.advantage"
+   ]
+  },
+  {
+   "line": 672,
+   "literal": "0.790",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.native_shap.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 672,
+   "literal": "0.011",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_moment_contrast.json:summary.mean.carry.advantage_ci95[min]",
+    "results_moment_contrast.json:summary.zero.carry.advantage_ci95[min]"
+   ]
+  },
+  {
+   "line": 673,
+   "literal": "0.827",
+   "tier": "D",
+   "n": 1,
+   "sources": [
+    "results_extraops.json: summary.native_shap.per_operator.native / summary.native_shap.per_operator.shuffle"
+   ]
+  },
+  {
+   "line": 673,
+   "literal": "0.278",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.zero_shap.worst_neutral_new5_ci[min]"
+   ]
+  },
+  {
+   "line": 673,
+   "literal": "0.060",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_moirai_null.json:per_seed[*].by_op.native.null_min_sampled[mean of 12]"
+   ]
+  },
+  {
+   "line": 674,
+   "literal": "0.816",
+   "tier": "B",
+   "n": 2,
+   "sources": [
+    "results_moment_contrast.json:per_seed[*].agree.native~mean.rel_l2[mean of 12]",
+    "results_moment_contrast.json:per_seed[*].agree.native~zero.rel_l2[mean of 12]"
+   ]
+  },
+  {
+   "line": 674,
+   "literal": "0.926",
+   "tier": "D",
+   "n": 3,
+   "sources": [
+    "results_extraops.json: summary.occlusion.per_operator.shuffle / summary.occlusion.per_operator.cond_mean",
+    "results_moirai_univariate.json: summary.mean.carry.z / summary.mean.carry.shapley",
+    "results_moirai_univariate.json: summary.zero.carry.z / summary.zero.carry.shapley"
+   ]
+  },
+  {
+   "line": 693,
+   "literal": "20.9",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_audit_calibration.json:config.real_hi",
+    "results_audit_calibration_nvar4.json:config.real_hi"
+   ]
+  },
+  {
+   "line": 693,
+   "literal": "10.4",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_audit_calibration.json:config.real_lo",
+    "results_audit_calibration_nvar4.json:config.real_lo"
+   ]
+  },
+  {
+   "line": 702,
+   "literal": "0.592",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_moirai_null.json:per_seed[*].by_op.native.null_max_sampled[mean of 12]"
+   ]
+  },
+  {
+   "line": 703,
+   "literal": "0.193",
+   "tier": "D",
+   "n": 2,
+   "sources": [
+    "results_moment_contrast.json: summary.mean.cond_mean.worst / summary.mean.cond_mean.pctile x100",
+    "results_moment_contrast.json: summary.zero.cond_mean.worst / summary.zero.cond_mean.pctile x100"
+   ]
+  },
+  {
+   "line": 705,
+   "literal": "0.479",
+   "tier": "A",
+   "n": 3,
+   "sources": [
+    "results_moment_contrast.json:summary.native.native.null_mean",
+    "results_moment_contrast.json:summary.mean.native.null_mean",
+    "results_moment_contrast.json:summary.zero.native.null_mean"
+   ]
+  },
+  {
+   "line": 705,
+   "literal": "0.053",
+   "tier": "B",
+   "n": 1,
+   "sources": [
+    "results_moirai_null.json:summary.interp.random.z_ci95[mean of 2]"
+   ]
+  },
+  {
+   "line": 728,
+   "literal": "0.804",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_audit_calibration.json:anchors.cov_only.shuffle_null"
+   ]
+  },
+  {
+   "line": 729,
+   "literal": "0.804",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_audit_calibration.json:anchors.cov_only.shuffle_null"
+   ]
+  },
+  {
+   "line": 731,
+   "literal": "0.790",
+   "tier": "A",
+   "n": 1,
+   "sources": [
+    "results_extraops.json:summary.native_shap.neutral_mean_old3"
+   ]
+  },
+  {
+   "line": 733,
+   "literal": "97",
+   "tier": "C",
+   "n": 5,
+   "sources": [
+    "results_extra.json:timeshap_faith.interp[mean of 12] x100",
+    "results_extra.json:timeshap_faith.carry[mean of 12] x100",
+    "results_extraops.json:per_seed[*].faith.occlusion.cond_mean[mean of 12] x100"
+   ]
+  },
+  {
+   "line": 736,
+   "literal": "0.23",
+   "tier": "A",
+   "n": 2,
+   "sources": [
+    "results_extraops.json:summary.random.worst_neutral_new5",
+    "results_moirai_null.json:summary.noise.null_mean"
+   ]
+  },
+  {
+   "line": 739,
+   "literal": "0.93",
+   "tier": "A",
+   "n": 4,
+   "sources": [
+    "results_crossmodel.json:mean_r",
+    "results_moirai_null.json:summary.interp.native_shap.z",
+    "results_moirai_univariate.json:summary.mean.interp.z"
+   ]
+  },
+  {
+   "line": 826,
+   "literal": "1.2",
+   "tier": "B",
+   "n": 3,
+   "sources": [
+    "results_moirai_univariate.json:per_seed[*].agree.native~mean.rel_l2[mean of 12]",
+    "results_moirai_univariate.json:per_seed[*].agree.native~zero.rel_l2[mean of 12]",
+    "results_poscontrol.json:per_seed.full[*].faith.mean.noise[mean of 12]"
+   ]
+  }
+ ],
+ "ambiguous": [
+  {
+   "line": 122,
+   "literal": "0.012",
+   "tier": "D",
+   "n": 6,
+   "sources": [
+    "results_moirai_null.json: summary.cond_mean.random.faith / summary.cond_mean.random.pctile",
+    "results_moirai_univariate.json: summary.mean.interp.z / summary.mean.interp.pctile",
+    "results_moirai_univariate.json: summary.mean.carry.z / summary.mean.carry.pctile"
+   ]
+  },
+  {
+   "line": 473,
+   "literal": "1.1",
+   "tier": "A",
+   "n": 7,
+   "sources": [
+    "results_moirai_null.json:summary.cond_mean.native_shap.z",
+    "results_moirai_univariate.json:summary.native.interp.shapley",
+    "results_moirai_univariate.json:summary.native.interp.z"
+   ]
+  },
+  {
+   "line": 500,
+   "literal": "0.91",
+   "tier": "A",
+   "n": 8,
+   "sources": [
+    "results_extra.json:corr_timeshap_vs_exact_mean",
+    "results_extraops.json:neutral_correlation.interp.shuffle",
+    "results_extraops.json:neutral_correlation.carry.shuffle"
+   ]
+  },
+  {
+   "line": 504,
+   "literal": "0.012",
+   "tier": "D",
+   "n": 6,
+   "sources": [
+    "results_moirai_null.json: summary.cond_mean.random.faith / summary.cond_mean.random.pctile",
+    "results_moirai_univariate.json: summary.mean.interp.z / summary.mean.interp.pctile",
+    "results_moirai_univariate.json: summary.mean.carry.z / summary.mean.carry.pctile"
+   ]
+  },
+  {
+   "line": 528,
+   "literal": "0.91",
+   "tier": "A",
+   "n": 8,
+   "sources": [
+    "results_extra.json:corr_timeshap_vs_exact_mean",
+    "results_extraops.json:neutral_correlation.interp.shuffle",
+    "results_extraops.json:neutral_correlation.carry.shuffle"
+   ]
+  },
+  {
+   "line": 538,
+   "literal": "0.91",
+   "tier": "A",
+   "n": 8,
+   "sources": [
+    "results_extra.json:corr_timeshap_vs_exact_mean",
+    "results_extraops.json:neutral_correlation.interp.shuffle",
+    "results_extraops.json:neutral_correlation.carry.shuffle"
+   ]
+  },
+  {
+   "line": 569,
+   "literal": "95",
+   "tier": "C",
+   "n": 6,
+   "sources": [
+    "results_amortized_percell.json:runs[*].summary.faithfulness.neutral_amortized[mean of 5] x100",
+    "results_amortized_percell.json:across_runs.native_ratio.max x100",
+    "results_moirai_null.json:per_seed[*].by_op.carry.native_shap.faith[mean of 12] x100"
+   ]
+  },
+  {
+   "line": 631,
+   "literal": "0.014",
+   "tier": "D",
+   "n": 6,
+   "sources": [
+    "results_moirai_null.json: summary.interp.mean_shap.z / summary.interp.mean_shap.pctile",
+    "results_moirai_null.json: summary.carry.mean_shap.z / summary.carry.mean_shap.pctile",
+    "results_moirai_null.json: summary.cond_mean.native_shap.z / summary.cond_mean.native_shap.pctile"
+   ]
+  },
+  {
+   "line": 673,
+   "literal": "0.819",
+   "tier": "D",
+   "n": 6,
+   "sources": [
+    "results_moment.json: summary.mean.per_operator.noise / summary.mean.per_operator.interp",
+    "results_moment.json: summary.zero.per_operator.noise / summary.zero.per_operator.interp",
+    "results_moment_a24.json: summary.mean.per_operator.interp / summary.mean.per_operator.carry"
+   ]
+  },
+  {
+   "line": 703,
+   "literal": "95",
+   "tier": "C",
+   "n": 6,
+   "sources": [
+    "results_amortized_percell.json:runs[*].summary.faithfulness.neutral_amortized[mean of 5] x100",
+    "results_amortized_percell.json:across_runs.native_ratio.max x100",
+    "results_moirai_null.json:per_seed[*].by_op.carry.native_shap.faith[mean of 12] x100"
+   ]
+  },
+  {
+   "line": 827,
+   "literal": "1.5",
+   "tier": "B",
+   "n": 11,
+   "sources": [
+    "results_moirai_null.json:per_seed[*].by_op.carry.null_max_sampled[mean of 12]",
+    "results_moirai_null.json:per_seed[*].by_op.interp.null_max_sampled[mean of 12]",
+    "results_moirai_null.json:summary.noise.native_shap.z_ci95[min]"
+   ]
+  },
+  {
+   "line": 834,
+   "literal": "0.2",
+   "tier": "A",
+   "n": 53,
+   "sources": [
+    "results_amortized_percell.json:across_runs.worst_cell_abs.mean",
+    "results_amortized_percell.json:across_runs.worst_cell_abs.min",
+    "results_amortized_percell.json:across_runs.worst_cell_abs.max"
+   ]
+  }
+ ],
+ "untraced": [
+  {
+   "line": 498,
+   "literal": "0.494",
+   "context": "0.778; occlusion scores 0.717; and random scores 0.494. The TimeSHAP-style"
+  },
+  {
+   "line": 545,
+   "literal": "0.494",
+   "context": "neutral mean & 0.808 & 0.807 & 0.790 & 0.788 & 0.779 & 0.778 & 0.717 & 0.494 \\\\"
+  },
+  {
+   "line": 646,
+   "literal": "0.119",
+   "context": "falls from $+0.340$ (small) to $+0.278$ (base) to $+0.119$ (large)---consistent"
+  },
+  {
+   "line": 650,
+   "literal": "0.036",
+   "context": "($\\Delta_{\\text{robust}}$ of $+0.011$, $+0.060$ and $-0.036$), and no attribution"
+  },
+  {
+   "line": 674,
+   "literal": "0.119",
+   "context": "large ($\\sim$311M) & 0.816 & $+0.119$ & 0.926 & $-0.036$ \\\\"
+  },
+  {
+   "line": 674,
+   "literal": "0.036",
+   "context": "large ($\\sim$311M) & 0.816 & $+0.119$ & 0.926 & $-0.036$ \\\\"
+  },
+  {
+   "line": 702,
+   "literal": "0.759",
+   "context": "wastewater native-mask attribution exceeded the mean baseline (0.759 vs.\\ 0.592;"
+  },
+  {
+   "line": 703,
+   "literal": "0.141",
+   "context": "location-cluster bootstrap native-minus-mean 95\\% CI 0.141--0.193), and the"
+  },
+  {
+   "line": 705,
+   "literal": "0.386",
+   "context": "advantage (0.479 vs.\\ 0.386; country-cluster CI 0.053--0.132). These matched-"
+  },
+  {
+   "line": 705,
+   "literal": "0.132",
+   "context": "advantage (0.479 vs.\\ 0.386; country-cluster CI 0.053--0.132). These matched-"
+  },
+  {
+   "line": 728,
+   "literal": "0.782",
+   "context": "on permutation-Shapley targets attains 0.782 faithfulness versus 0.804 for exact"
+  },
+  {
+   "line": 824,
+   "literal": "8.2",
+   "context": "$s=6$) this is $6{,}862$ evaluations per seed and about $8.2\\times10^{4}$ for the"
+  }
+ ],
+ "files": [
+  "number_audit.json",
+  "results_amortized.json",
+  "results_amortized_percell.json",
+  "results_audit_calibration.json",
+  "results_audit_calibration_nvar4.json",
+  "results_baselines.json",
+  "results_baselines_flu.json",
+  "results_baselines_wbe.json",
+  "results_chronos2_circularity.json",
+  "results_crossmodel.json",
+  "results_extra.json",
+  "results_extraops.json",
+  "results_moirai_null.json",
+  "results_moirai_univariate.json",
+  "results_moment.json",
+  "results_moment_a16.json",
+  "results_moment_a24.json",
+  "results_moment_a48.json",
+  "results_moment_contrast.json",
+  "results_poscontrol.json",
+  "results_realdata_flu.json",
+  "results_realdata_wbe.json",
+  "results_robustness.json",
+  "results_semisynth.json",
+  "results_synth.json"
+ ]
+}

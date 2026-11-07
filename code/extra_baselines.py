@@ -12,6 +12,7 @@
 Run:  conda activate xtsfm && python extra_baselines.py --seeds 12 --m_perm 64
 Output: results_extra.json
 """
+import os
 import numpy as np, json, argparse, time
 from math import comb
 import xtsfm_core as C, predict_util as P
@@ -74,7 +75,7 @@ def run(a):
             res[op]['timeshap'].append(CC.faith_op(mf, y, X, phi_ts, op))
         print('seed', s, 'done  corr(TimeSHAP, exact-Shapley)=%.3f' % corr[-1], flush=True)
     robust = float(np.mean([np.mean(res[o]['timeshap']) for o in neutral]))
-    out = {'seeds': a.seeds,
+    out = {'seeds': a.seeds, 'config': vars(a),
            'timeshap_faith': {op: res[op]['timeshap'] for op in allops},
            'timeshap_robust': robust,
            'timeshap_native': float(np.mean(res['native']['timeshap'])),
@@ -91,12 +92,13 @@ def run(a):
             print('[attention] unavailable:', str(e)[:200])
     out['attention_rollout'] = att
 
-    json.dump(out, open('results_extra.json', 'w'), indent=2)
+    os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
+    json.dump(out, open(a.out, 'w'), indent=2)
     print('\n=== EXTRA BASELINES (%d seeds) ===' % a.seeds)
     print('TimeSHAP (KernelSHAP)  robust=%.3f  native=%.3f' % (robust, out['timeshap_native']))
     print('corr(TimeSHAP, exact permutation-Shapley) = %.3f' % out['corr_timeshap_vs_exact_mean'])
     print('attention rollout status:', att.get('status'))
-    print('saved results_extra.json')
+    print('saved', a.out)
 
 
 def attention_rollout_eval(mf, n, seeds):
@@ -132,4 +134,5 @@ if __name__ == '__main__':
     ap.add_argument('--nsamp', type=int, default=300)
     ap.add_argument('--attention', action='store_true', help='attempt attention rollout')
     ap.add_argument('--device', default=None)
+    ap.add_argument('--out', default='../results/results_extra.json')
     t0 = time.time(); run(ap.parse_args()); print('elapsed %.1fs' % (time.time() - t0))
