@@ -3,7 +3,7 @@
 Code and data accompanying the paper:
 
 > **Operator-Agnostic Faithfulness Evaluation for Time-Series Foundation-Model Attribution**
-> Doo-Hee Lee, Jeongyun Kim, Jin Yoo, Ku Kang. *Knowledge-Based Systems* (under review), 2026.
+> Doo-Hee Lee, Jeongyun Kim, Jin Yoo, Ku Kang. *Applied Intelligence* (under review), 2026.
 
 This repository reproduces the full analysis: the synthetic data-generating process
 and seed list, the coalition/removal **operator** implementations (native, mean,
@@ -116,7 +116,7 @@ licenses of their original providers; see `DATA_MANIFEST.md`.
 @article{xtsfm2026,
   title   = {Operator-Agnostic Faithfulness Evaluation for Time-Series Foundation-Model Attribution},
   author  = {Lee, Doo-Hee and Kim, Jeongyun and Yoo, Jin and Kang, Ku},
-  journal = {Knowledge-Based Systems (under review)},
+  journal = {Applied Intelligence (under review)},
   year    = {2026}
 }
 ```
